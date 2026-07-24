@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "gitpulse"
+version = "1.0.0"
+description = "Generate beautiful HTML stats reports from any git repository"
+requires-python = ">=3.11"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Abir Khan" }]
+keywords = ["git", "stats", "visualization", "report", "cli"]
+
+[project.scripts]
+gitpulse = "gitpulse.__main__:main"
